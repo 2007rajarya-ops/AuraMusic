@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111622">
+  <meta name="description" content="Get Aura Music by AR Studios. Download the Android app.">
+  <title>Aura Music — Download | AR Studios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--ink:#111622;--panel:#171e2b;--line:#2a3444;--linen:#F6F4EF;--muted:#aab4c2;--red:#eb2626;--silver:#e2e8f0;--steel:#64748b}
+    *{box-sizing:border-box} body{margin:0;background:var(--ink);color:var(--linen);font-family:Inter, sans-serif;min-height:100vh}
+    a{color:inherit;text-decoration:none}.shell{max-width:1120px;margin:auto;padding:28px 34px 24px}
+    header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0 24px}
+    .studio{display:flex;align-items:center;gap:12px;font:700 15px 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em}
+    .mark{width:37px;height:37px;border:1.5px solid var(--silver);display:grid;place-items:center;position:relative;font:700 20px 'Plus Jakarta Sans';letter-spacing:-.12em;padding-right:3px}
+    .mark:after{content:"";position:absolute;width:6px;height:6px;background:var(--red);right:-3px;top:-3px}
+    .mono{font:500 10px 'JetBrains Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+    main{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center;padding:76px 0 86px}
+    .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:26px}.rule{height:1px;width:32px;background:var(--red)}
+    h1{font:800 clamp(48px,7vw,78px)/.98 'Plus Jakarta Sans',sans-serif;letter-spacing:-.075em;margin:0;max-width:620px}
+    h1 span{color:#aeb9cc}.intro{max-width:490px;color:#b5bfcd;font-size:16px;line-height:1.8;margin:24px 0 32px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}.button{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:16px 21px;border-radius:5px;font-weight:700;font-size:14px;transition:transform .18s ease,border-color .18s ease}
+    .button:hover{transform:translateY(-2px)}.primary{background:var(--linen);color:var(--ink)}.secondary{border:1px solid #455064;color:var(--silver)}
+    .button svg{width:18px;height:18px}.fine{font-size:12px;color:#8793a4;margin-top:17px;line-height:1.6}
+    .visual{border:1px solid #303a4b;border-radius:18px;padding:20px;background:linear-gradient(145deg,#1a2231,#121925);position:relative;max-width:390px;width:100%;justify-self:end}
+    .visual:before{content:"";position:absolute;inset:10px;border:1px solid rgba(226,232,240,.055);border-radius:12px;pointer-events:none}
+    .screen-head{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 20px;color:#dce3ed;font:600 13px 'Plus Jakarta Sans'}
+    .aura-icon{width:45px;height:45px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#aab7ff 0 34%,#202a4d 36% 60%,#111622 63%);box-shadow:0 0 0 5px #242b43;display:inline-block}
+    .screen-title{font:700 23px 'Plus Jakarta Sans';letter-spacing:-.04em;margin:12px 0 20px}
+    .track{display:flex;align-items:center;gap:13px;padding:13px 11px;border:1px solid #30394a;border-radius:10px;background:#141b28;margin-top:9px}
+    .cover{width:48px;height:48px;border-radius:7px;background:linear-gradient(135deg,#6e6bb7,#252d51);display:grid;place-items:center;color:#dce3ff;font-size:20px}
+    .track strong{display:block;font-size:12px}.track small{display:block;color:#96a1b1;font-size:11px;margin-top:5px}
+    .track .end{margin-left:auto;color:#aeb9ff;font-size:18px}
+    .screen-foot{border-top:1px solid #30394a;margin-top:20px;padding:15px 4px 3px;display:flex;justify-content:space-between;color:#8f9bad;font-size:10px}
+    .availability{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+    .status{width:8px;height:8px;background:#8da3ff;border-radius:50%;box-shadow:0 0 0 4px rgba(141,163,255,.12)}
+    .availability strong{font-size:13px}.availability p{margin:5px 0 0;color:#9ca8b8;font-size:12px}
+    footer{border-top:1px solid var(--line);padding:23px 0 4px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#8793a4;font-size:11px}
+    .footer-brand{color:var(--silver);font-weight:600}.footer-right{font:500 10px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase}
+    @media(max-width:760px){.shell{padding:20px 22px}.studio{font-size:13px}main{grid-template-columns:1fr;gap:42px;padding:58px 0 56px}.visual{justify-self:start;max-width:100%}h1{font-size:clamp(48px,13vw,72px)}.intro{font-size:15px}.availability{margin-top:4px}footer{align-items:flex-start;flex-direction:column;gap:10px}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <a class="studio" href="https://github.com/2007rajarya-ops/AuraMusic" aria-label="AR Studios GitHub repository">
+      <span class="mark">AR</span><span>AR Studios</span>
+    </a>
+    <span class="mono">A product by AR Studios</span>
+  </header>
+  <main>
+    <section>
+      <div class="eyebrow mono"><span class="rule"></span> Music, made personal</div>
+      <h1>Your music.<br><span>Your space.</span></h1>
+      <p class="intro">Meet Aura Music — a focused, personal listening experience designed to keep your library close and your music in the moment.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/2007rajarya-ops/AuraMusic/releases/latest/download/AuraMusic-v1.1.apk" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg>
+          Download for Android
+        </a>
+        <a class="button secondary" href="#ios">iOS availability</a>
+      </div>
+      <p class="fine">Android APK · Version 1.1 · 64 KB<br>Installation may require permission to install apps from your browser.</p>
+    </section>
+    <aside class="visual" aria-label="Aura Music interface preview">
+      <div class="screen-head"><span style="display:flex;align-items:center;gap:12px"><i class="aura-icon"></i> Aura</span><span>◌</span></div>
+      <div class="screen-title">Your library</div>
+      <div class="track"><div class="cover">♥</div><div><strong>Liked songs</strong><small>Your favourites, together</small></div><span class="end">♡</span></div>
+      <div class="track"><div class="cover">↓</div><div><strong>Downloads</strong><small>Listen offline</small></div><span class="end">↧</span></div>
+      <div class="track"><div class="cover">◷</div><div><strong>Recently played</strong><small>Pick up where you left off</small></div><span class="end">↗</span></div>
+      <div class="track"><div class="cover">♫</div><div><strong>All songs</strong><small>Your music library</small></div><span class="end">•••</span></div>
+      <div class="screen-foot"><span>HOME</span><span>SEARCH</span><span style="color:#b5c0ff">LIBRARY</span><span>SETTINGS</span></div>
+    </aside>
+  </main>
+  <section class="availability" id="ios">
+    <span class="status"></span>
+    <div><strong>Android is available. iOS is in the works.</strong><p>The iPhone version is not available yet. Follow AR Studios for future release updates.</p></div>
+  </section>
+  <footer>
+    <span class="footer-brand">AR Studios <span style="color:#758195;font-weight:400">· Built with intent.</span></span>
+    <span class="footer-right">© 2026 AR Studios. All rights reserved.</span>
+  </footer>
+</div>
+</body>
+</html>
